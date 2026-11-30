@@ -16,6 +16,9 @@ on:
       - "bun.lockb"
       - "examples/**"
 
+permissions:
+  contents: read
+
 jobs:
   examples:
     runs-on: ubuntu-latest
